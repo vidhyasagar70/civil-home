@@ -84,7 +84,7 @@ export const ContactSection: React.FC = () => {
                 type="submit"
                 className="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors flex items-center justify-center gap-2"
               >
-                <span>Send & Join Telegram</span>
+                <span>Send</span>
               </button>
             </form>
           </div>
