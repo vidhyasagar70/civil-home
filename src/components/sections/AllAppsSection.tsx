@@ -3,7 +3,7 @@ import { AppIcon } from '../common/AppIcon';
 
 export const AllAppsSection: React.FC = () => {
     return (
-        <section className="bg-gray-50 px-4 py-16 lg:py-24 lg:px-8">
+        <section id="apps" className="bg-gray-50 px-4 py-16 lg:py-24 lg:px-8">
             <div className="max-w-6xl mx-auto">
                 <div className="bg-white rounded-3xl shadow-xl p-8 lg:p-16">
                     <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -19,49 +19,34 @@ export const AllAppsSection: React.FC = () => {
                             </p>
 
                             {/* App Icons Grid */}
-                            <div className="grid grid-cols-4 gap-3 max-w-md">
+                            <div className="grid grid-cols-5 gap-3 mb-6">
                                 {[
-                                    { name: 'Ai', bg: 'bg-orange-900', label: 'Illustrator', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRIPu4aCeXypNowiwLrbYh-ie66sT_giHDg&s' },
-                                    { name: 'Xd', bg: 'bg-purple-900', label: 'XD', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png' },
-                                    { name: 'Ps', bg: 'bg-blue-900', label: 'Photoshop', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png' },
-                                    { name: 'Id', bg: 'bg-pink-900', label: 'InDesign', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png' },
-                                    { name: 'Br', bg: 'bg-blue-950', label: 'Bridge', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png' },
-                                    { name: 'Dn', bg: 'bg-green-600', label: 'Dimension', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png' },
-                                    { name: 'Dw', bg: 'bg-purple-900', label: 'Dreamweaver', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Adobe_Dreamweaver_CC_icon.svg/1051px-Adobe_Dreamweaver_CC_icon.svg.png' },
-                                    { name: 'An', bg: 'bg-blue-900', label: 'Animate', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png' },
-                                    { name: 'Fr', bg: 'bg-cyan-900', label: 'Fresco', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Adobe_Fresco_CC_icon.svg/1200px-Adobe_Fresco_CC_icon.svg.png' },
-                                    { name: 'Ar', bg: 'bg-teal-700', label: 'Aero', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Adobe_Aero_icon_%282021%29.svg/360px-Adobe_Aero_icon_%282021%29.svg.png?20210709114750https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Adobe_Aero_icon_%282021%29.svg/1200px-Adobe_Aero_icon_%282021%29.svg.png' },
-                                    { name: 'Ic', bg: 'bg-pink-900', label: 'InCopy', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY8Qx_Mk2FLdKOxJLu2cDPDhiNacIRQWIY7w&s' },
-                                    { name: 'Au', bg: 'bg-indigo-900', label: 'Audition', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHe04etgPkPcgMrTRaQfBS5eczvciTX1gyow&s' },
-                                    { name: 'Lr', bg: 'bg-blue-700', label: 'Lightroom', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png' },
-                                    { name: 'Me', bg: 'bg-purple-700', label: 'Media Encoder', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMdR9nY8WDwXhW298saGjZ7E08eEYeYe62AQ&s' },
-                                    { name: 'Ae', bg: 'bg-indigo-950', label: 'After Effects', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png' },
-                                    { name: 'Pf', bg: 'bg-gray-900', label: 'Portfolio', iconUrl: 'https://static.vecteezy.com/system/resources/previews/065/738/871/non_2x/adobe-portfolio-icon-app-logo-editable-premium-social-media-design-for-digital-download-free-vector.jpg' },
-                                    { name: 'Pl', bg: 'bg-purple-900', label: 'Prelude', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Adobe_Prelude_CC_icon.svg/2101px-Adobe_Prelude_CC_icon.svg.png' },
-                                    { name: 'Ru', bg: 'bg-indigo-900', label: 'Rush', iconUrl: 'https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxmLyev8lQqdcnyOT14eclvO64XmP5Tkr9BDr-u8Daph2D_3v4syTj4mAvVa3ygUMLXoM3sb0M' },
-                                    { name: 'St', bg: 'bg-blue-950', label: 'Stock', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/7/7e/Adobe_Stock_2021_Logo.png' },
-                                    { name: 'Pr', bg: 'bg-purple-900', label: 'Premiere Pro', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIYHHwdRgN5BgsSjZKGQ_Ij5zpseo2DXl7OQ&s' },
-                                    { name: 'ƒ', bg: 'bg-gray-950', label: 'Figma Sync', iconUrl: 'https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/figma-color.png' },
-                                    { name: 'Ca', bg: 'bg-gray-900', label: 'Character Animator', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Adobe_Character_Animator_icon_%282020%29.svg/768px-Adobe_Character_Animator_icon_%282020%29.svg.png' },
-                                    { name: 'Sp', bg: 'bg-red-600', label: 'Spark', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1SpZnKg207G82kK8NikQ4GAOcAw2EYKjsoQ&s' },
+                                    { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png', label: 'Photoshop' },
+                                    { code: 'Ai', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRIPu4aCeXypNowiwLrbYh-ie66sT_giHDg&s', label: 'Illustrator' },
+                                    { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png', label: 'InDesign' },
+                                    { code: 'Pr', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIYHHwdRgN5BgsSjZKGQ_Ij5zpseo2DXl7OQ&s', label: 'Premiere Pro' },
+                                    { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png', label: 'After Effects' },
+                                    { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png', label: 'XD' },
+                                    { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png', label: 'Dimension' },
+                                    { code: 'An', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png', label: 'Animate' },
+                                    { code: 'Br', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png', label: 'Bridge' },
+                                    { code: 'Lr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png', label: 'Lightroom' },
                                 ].map((app, i) => (
-                                    <div key={i} className="flex items-center justify-center text-center h-23">
-                                        <AppIcon
-                                            name={app.name}
-                                            label={app.label}
-                                            bgColor={app.bg}
-                                            iconUrl={app.iconUrl || undefined}
-                                            sizeClass="w-12 h-12"
-                                        />
-                                    </div>
+                                    <AppIcon
+                                        key={i}
+                                        name={app.code}
+                                        label={app.label}
+                                        bgColor="bg-white"
+                                        iconUrl={app.iconUrl}
+                                        sizeClass="w-12 h-12"
+                                    />
                                 ))}
                             </div>
 
                             {/* Platform Support */}
                             <div className="pt-6 space-y-3">
                                 <p className="text-gray-900 font-semibold text-sm">
-                                    Commercial License<br />
-                                    Electronic Download
+                                    Commercial License
                                 </p>
                                 <div className="flex items-center gap-6 text-gray-900">
                                     <svg className="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">

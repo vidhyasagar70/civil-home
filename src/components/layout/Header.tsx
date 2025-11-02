@@ -6,13 +6,13 @@ export const Header: React.FC = () => {
     const [isMenuOpen, setIsMenuOpen] = React.useState(false);
 
     const navLinks = [
-        { label: 'Home', href: '#' },
-        { label: 'Features', href: '#' },
-        { label: 'Apps', href: '#' },
-        { label: 'Pricing', href: '#' },
-        { label: 'Reviews', href: '#' },
-        { label: 'FAQ', href: '#' },
-        { label: 'Contact', href: '#' },
+        { label: 'Home', href: '#home' },
+        { label: 'Features', href: '#features' },
+        { label: 'Apps', href: '#apps' },
+        { label: 'Pricing', href: '#pricing' },
+        { label: 'Reviews', href: '#reviews' },
+        { label: 'FAQ', href: '#faq' },
+        { label: 'Contact', href: '#contact' },
     ];
 
     return (
@@ -35,6 +35,11 @@ export const Header: React.FC = () => {
                             key={link.label}
                             href={link.href}
                             className="text-gray-700 hover:text-red-600 transition-colors"
+                            onClick={(e) => {
+                                e.preventDefault();
+                                const element = document.querySelector(link.href);
+                                element?.scrollIntoView({ behavior: 'smooth' });
+                            }}
                         >
                             {link.label}
                         </a>
@@ -64,6 +69,12 @@ export const Header: React.FC = () => {
                                 key={link.label}
                                 href={link.href}
                                 className="text-gray-700 hover:text-red-600 transition-colors"
+                                onClick={(e) => {
+                                    e.preventDefault();
+                                    const element = document.querySelector(link.href);
+                                    element?.scrollIntoView({ behavior: 'smooth' });
+                                    setIsMenuOpen(false);
+                                }}
                             >
                                 {link.label}
                             </a>

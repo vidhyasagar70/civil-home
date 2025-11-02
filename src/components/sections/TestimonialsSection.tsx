@@ -27,7 +27,7 @@ export const TestimonialsSection: React.FC = () => {
   ];
 
   return (
-    <section className="bg-white px-4 py-16 lg:py-24 lg:px-8">
+    <section id="reviews" className="bg-white px-4 py-16 lg:py-24 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 text-center mb-12 lg:mb-16">
           What Our Customers Say

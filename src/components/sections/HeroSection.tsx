@@ -3,7 +3,7 @@ import { Button } from '../common/Button';
 
 export const HeroSection: React.FC = () => {
   return (
-    <section className="bg-pink-50 px-4 py-12 lg:py-20 lg:px-8">
+    <section id="home" className="bg-pink-50 px-4 py-12 lg:py-20 lg:px-8">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
         {/* Left Content */}
         <div className="space-y-6">
@@ -92,15 +92,29 @@ export const HeroSection: React.FC = () => {
 
                   {/* App Icons Grid */}
                   <div className="grid grid-cols-5 gap-3 mb-6">
-                    {['Ps', 'Ai', 'Id', 'Pr', 'Ae', 'Xd', 'Dn', 'An', 'Br', 'Lr'].map(
-                      (app, i) => (
-                        <div
-                          key={i}
-                          className="w-12 h-12 bg-gray-900 rounded-lg flex items-center justify-center text-white font-bold text-sm"
-                        >
-                          {app}
-                        </div>
-                      )
+                    {[
+                      { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png' },
+                      { code: 'Ai', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRIPu4aCeXypNowiwLrbYh-ie66sT_giHDg&s' },
+                      { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png' },
+                      { code: 'Pr', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIYHHwdRgN5BgsSjZKGQ_Ij5zpseo2DXl7OQ&s' },
+                      { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png' },
+                      { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png' },
+                      { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png' },
+                      { code: 'An', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png' },
+                      { code: 'Br', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png' },
+                      { code: 'Lr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png' },
+                    ].map((app, i) => (
+                      <div
+                        key={i}
+                        className="w-12 h-12 bg-gray-900 rounded-lg flex items-center justify-center overflow-hidden"
+                      >
+                        <img
+                          src={app.iconUrl}
+                          alt={app.code}
+                          className="w-full h-full object-cover"
+                        />
+                      </div>
+                    )
                     )}
                   </div>
 
