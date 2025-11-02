@@ -16,14 +16,14 @@ export const Header: React.FC = () => {
     ];
 
     return (
-        <header className="fixed top-0 left-0 right-0 z-50 bg-pink-50 px-4 lg:px-8 border-b border-pink-100 h-20">
+        <header className="fixed top-0 left-0 right-0 z-50 bg-pink-50 px-3 sm:px-4 lg:px-8 border-b border-pink-100 h-16 sm:h-20">
             <nav className="max-w-7xl mx-auto flex items-center justify-between h-full">
                 {/* Logo */}
-                <div className="flex items-center -ml-15">
+                <div className="flex items-center -ml-2">
                     <img
                         src="/logo1.png"
                         alt="Civil Digital Store Logo"
-                        className="h-12 w-auto object-contain"
+                        className="h-10 sm:h-12 w-auto object-contain"
                     />
                 </div>
 
@@ -52,22 +52,23 @@ export const Header: React.FC = () => {
 
                 {/* Mobile Menu Button */}
                 <button
-                    className="lg:hidden text-gray-700"
+                    className="lg:hidden text-gray-700 p-2"
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    aria-label="Toggle menu"
                 >
-                    {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+                    {isMenuOpen ? <X size={20} className="sm:w-6 sm:h-6" /> : <Menu size={20} className="sm:w-6 sm:h-6" />}
                 </button>
             </nav>
 
             {/* Mobile Menu (renders below header) */}
             {isMenuOpen && (
-                <div className="lg:hidden mt-16 pb-4 bg-pink-50 border-b border-pink-100">
-                    <div className="flex flex-col gap-4 p-4">
+                <div className="lg:hidden absolute top-full left-0 right-0 bg-pink-50 border-b border-pink-100 shadow-lg">
+                    <div className="flex flex-col gap-3 p-4 max-h-[calc(100vh-4rem)] overflow-y-auto">
                         {navLinks.map((link) => (
                             <a
                                 key={link.label}
                                 href={link.href}
-                                className="text-gray-700 hover:text-red-600 transition-colors"
+                                className="text-gray-700 hover:text-red-600 transition-colors py-2 px-3 rounded-lg hover:bg-pink-100 text-sm sm:text-base"
                                 onClick={(e) => {
                                     e.preventDefault();
                                     const element = document.querySelector(link.href);
@@ -78,7 +79,7 @@ export const Header: React.FC = () => {
                                 {link.label}
                             </a>
                         ))}
-                        <Button className="w-full">Buy Now Instantly</Button>
+                        <Button className="w-full mt-2">Buy Now Instantly</Button>
                     </div>
                 </div>
             )}

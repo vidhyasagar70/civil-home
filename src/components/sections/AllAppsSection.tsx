@@ -5,11 +5,11 @@ export const AllAppsSection: React.FC = () => {
     return (
         <section id="apps" className="bg-gray-50 px-4 py-16 lg:py-24 lg:px-8">
             <div className="max-w-6xl mx-auto">
-                <div className="bg-white rounded-3xl shadow-xl p-8 lg:p-16">
-                    <div className="grid lg:grid-cols-2 gap-12 items-center">
+                <div className="bg-white rounded-2xl sm:rounded-3xl shadow-xl p-6 sm:p-8 lg:p-16">
+                    <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                         {/* Left Content */}
-                        <div className="space-y-6">
-                            <h2 className="text-4xl lg:text-5xl font-bold text-gray-900">
+                        <div className="space-y-4 sm:space-y-6">
+                            <h2 className="text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-bold text-gray-900">
                                 Adobe Creative Cloud<br />
                                 All Apps.
                             </h2>
@@ -19,12 +19,12 @@ export const AllAppsSection: React.FC = () => {
                             </p>
 
                             {/* App Icons Grid */}
-                            <div className="grid grid-cols-5 gap-3 mb-6">
+                            <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2 sm:gap-3 mb-6">
                                 {[
                                     { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png', label: 'Photoshop' },
-                                    { code: 'Ai', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRIPu4aCeXypNowiwLrbYh-ie66sT_giHDg&s', label: 'Illustrator' },
+                                    { code: 'Ai', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/1200px-Adobe_Illustrator_CC_icon.svg.png', label: 'Illustrator' },
                                     { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png', label: 'InDesign' },
-                                    { code: 'Pr', iconUrl: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIYHHwdRgN5BgsSjZKGQ_Ij5zpseo2DXl7OQ&s', label: 'Premiere Pro' },
+                                    { code: 'Pr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/1200px-Adobe_Premiere_Pro_CC_icon.svg.png', label: 'Premiere Pro' },
                                     { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png', label: 'After Effects' },
                                     { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png', label: 'XD' },
                                     { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png', label: 'Dimension' },
@@ -38,26 +38,26 @@ export const AllAppsSection: React.FC = () => {
                                         label={app.label}
                                         bgColor="bg-white"
                                         iconUrl={app.iconUrl}
-                                        sizeClass="w-12 h-12"
+                                        sizeClass="w-10 h-10 sm:w-12 sm:h-12"
                                     />
                                 ))}
                             </div>
 
                             {/* Platform Support */}
-                            <div className="pt-6 space-y-3">
-                                <p className="text-gray-900 font-semibold text-sm">
+                            <div className="pt-4 sm:pt-6 space-y-3">
+                                <p className="text-gray-900 font-semibold text-xs sm:text-sm">
                                     Commercial License
                                 </p>
-                                <div className="flex items-center gap-6 text-gray-900">
-                                    <svg className="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+                                <div className="flex items-center gap-3 sm:gap-6 text-gray-900">
+                                    <svg className="w-6 h-6 sm:w-8 sm:h-8" viewBox="0 0 24 24" fill="currentColor">
                                         <path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 21.97C14.32 22 13.89 21.18 12.37 21.18C10.84 21.18 10.37 21.95 9.09997 22C7.78997 22.05 6.79997 20.68 5.95997 19.47C4.24997 17 2.93997 12.45 4.69997 9.39C5.56997 7.87 7.12997 6.91 8.81997 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.09 16.67C20.06 16.74 19.67 18.11 18.71 19.5ZM13 3.5C13.73 2.67 14.94 2.04 15.94 2C16.07 3.17 15.6 4.35 14.9 5.19C14.21 6.04 13.07 6.7 11.95 6.61C11.8 5.46 12.36 4.26 13 3.5Z" />
                                     </svg>
-                                    <div className="w-px h-8 bg-gray-300"></div>
-                                    <svg className="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+                                    <div className="w-px h-6 sm:h-8 bg-gray-300"></div>
+                                    <svg className="w-6 h-6 sm:w-8 sm:h-8" viewBox="0 0 24 24" fill="currentColor">
                                         <path d="M3,12V6.75L9,5.43V11.91L3,12M20,3V11.75L10,11.9V5.21L20,3M3,13L9,13.09V19.9L3,18.75V13M20,13.25V22L10,20.09V13.1L20,13.25Z" />
                                     </svg>
-                                    <div className="w-px h-8 bg-gray-300"></div>
-                                    <svg className="w-8 h-8" viewBox="0 0 24 24" fill="currentColor">
+                                    <div className="w-px h-6 sm:h-8 bg-gray-300"></div>
+                                    <svg className="w-6 h-6 sm:w-8 sm:h-8" viewBox="0 0 24 24" fill="currentColor">
                                         <path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4M12,6A6,6 0 0,1 18,12A6,6 0 0,1 12,18A6,6 0 0,1 6,12A6,6 0 0,1 12,6M12,8A4,4 0 0,0 8,12A4,4 0 0,0 12,16A4,4 0 0,0 16,12A4,4 0 0,0 12,8Z" />
                                     </svg>
                                 </div>
@@ -65,10 +65,10 @@ export const AllAppsSection: React.FC = () => {
                         </div>
 
                         {/* Right Content - Badge */}
-                        <div className="flex justify-center lg:justify-end">
+                        <div className="flex justify-center lg:justify-end mt-8 lg:mt-0">
                             <div className="relative">
                                 {/* Badge */}
-                                <div className="relative w-64 h-64 lg:w-80 lg:h-80">
+                                <div className="relative w-48 h-48 sm:w-64 sm:h-64 lg:w-80 lg:h-80">
                                     {/* Star Badge Background */}
                                     <svg viewBox="0 0 200 200" className="w-full h-full">
                                         <defs>
@@ -88,14 +88,14 @@ export const AllAppsSection: React.FC = () => {
 
                                     {/* Badge Content */}
                                     <div className="absolute inset-0 flex flex-col items-center justify-center">
-                                        <div className="text-5xl font-bold text-gray-900 mb-2">100%</div>
-                                        <div className="bg-gray-700 text-white px-6 py-2 text-lg font-bold tracking-wide mb-1">
+                                        <div className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-1 sm:mb-2">100%</div>
+                                        <div className="bg-gray-700 text-white px-3 sm:px-4 lg:px-6 py-1 sm:py-2 text-xs sm:text-sm lg:text-lg font-bold tracking-wide mb-1">
                                             SATISFACTION
                                         </div>
-                                        <div className="bg-yellow-500 text-gray-900 px-6 py-2 text-lg font-bold tracking-wide">
+                                        <div className="bg-yellow-500 text-gray-900 px-3 sm:px-4 lg:px-6 py-1 sm:py-2 text-xs sm:text-sm lg:text-lg font-bold tracking-wide">
                                             GUARANTEE
                                         </div>
-                                        <div className="text-2xl mt-2">★★★</div>
+                                        <div className="text-lg sm:text-xl lg:text-2xl mt-1 sm:mt-2">★★★</div>
                                     </div>
 
                                     {/* Ribbon */}

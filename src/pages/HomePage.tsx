@@ -14,7 +14,7 @@ import { ScrollToTop } from '../components/common/ScrollToTop';
 
 export const HomePage: React.FC = () => {
     return (
-        <div className="min-h-screen bg-white pt-16">
+        <div className="min-h-screen bg-white pt-16 sm:pt-20">
             <Header />
             <HeroSection />
             <FeaturesSection />
