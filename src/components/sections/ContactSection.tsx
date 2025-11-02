@@ -1,5 +1,5 @@
 import React from 'react';
-import { Send, Mail, Phone } from 'lucide-react';
+import { Send, Mail, Phone, Locate } from 'lucide-react';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = React.useState({
@@ -25,7 +25,7 @@ export const ContactSection: React.FC = () => {
     <section id="contact" className="bg-white px-4 py-16 lg:py-24 lg:px-8">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 text-center mb-12 lg:mb-16">
-          Contact GAMA AGANCY
+          Contact Civil Digital Store
         </h2>
 
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12">
@@ -93,29 +93,52 @@ export const ContactSection: React.FC = () => {
           <div className="bg-gray-50 rounded-2xl p-8 space-y-6">
             <h3 className="text-2xl font-bold text-gray-900 mb-6">Connect With Us</h3>
 
-            <a
-              href="#"
-              className="flex items-center gap-3 text-blue-600 hover:text-blue-700 transition-colors"
-            >
-              <Send className="w-6 h-6" />
-              <span className="font-medium">Join Our Telegram Channel</span>
-            </a>
-
             <div className="flex items-center gap-3 text-gray-700">
-              <Mail className="w-6 h-6" />
-              <span>contact@gamaagency.com</span>
+              <Phone className="w-6 h-6 text-blue-600" />
+              <div>
+                <p className="font-semibold text-gray-900">Call Us 24/7</p>
+                <a href="tel:+918807423228" className="text-blue-600 hover:text-blue-700">
+                  +91 88074 23228
+                </a>
+              </div>
             </div>
 
             <div className="flex items-center gap-3 text-gray-700">
-              <Phone className="w-6 h-6" />
-              <span>+91 98765 43210</span>
+              <Mail className="w-6 h-6 text-blue-600" />
+              <div>
+                <p className="font-semibold text-gray-900">Email Us</p>
+                <a href="mailto:admin@civildigitalstore.com" className="text-blue-600 hover:text-blue-700 break-all">
+                  admin@civildigitalstore.com
+                </a>
+              </div>
             </div>
 
-            <div className="pt-6">
-              <button className="w-full bg-red-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-red-700 transition-colors">
-                Buy Instantly for ₹899
-              </button>
+            <div className="flex items-center gap-3 text-gray-700">
+              <Send className="w-6 h-6 text-blue-600" />
+              <div>
+                <p className="font-semibold text-gray-900">Alternative Email</p>
+                <a href="mailto:civildigitalstore@gmail.com" className="text-blue-600 hover:text-blue-700 break-all">
+                  civildigitalstore@gmail.com
+                </a>
+              </div>
             </div>
+
+            <div className="pt-6 border-t border-gray-200">
+
+              <p className="text-sm text-gray-600 mb-2">  Location</p>
+              <p className="text-gray-900 font-medium">Thanjavur, Tamil Nadu, India</p>
+            </div>
+
+            {/* <div className="pt-4">
+              <a 
+                href="https://maps.app.goo.gl/UsepnwEqHCPHX3JY7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors flex items-center justify-center gap-2"
+              >
+                <span>View on Google Maps</span>
+              </a>
+            </div> */}
           </div>
         </div>
       </div>

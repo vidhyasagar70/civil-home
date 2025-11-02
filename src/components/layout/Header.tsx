@@ -19,13 +19,12 @@ export const Header: React.FC = () => {
         <header className="fixed top-0 left-0 right-0 z-50 bg-pink-50 px-4 lg:px-8 border-b border-pink-100 h-20">
             <nav className="max-w-7xl mx-auto flex items-center justify-between h-full">
                 {/* Logo */}
-                <div className="flex items-center gap-2">
-                    <div className="w-8 h-8 bg-red-600 rounded-lg flex items-center justify-center">
-                        <div className="w-5 h-5 border-2 border-white rounded-full"></div>
-                    </div>
-                    <span className="text-red-600 font-bold text-xl tracking-tight">
-                        GAMA AGANCY
-                    </span>
+                <div className="flex items-center -ml-15">
+                    <img
+                        src="/logo1.png"
+                        alt="Civil Digital Store Logo"
+                        className="h-12 w-auto object-contain"
+                    />
                 </div>
 
                 {/* Desktop Navigation */}
