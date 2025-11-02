@@ -21,22 +21,23 @@ export const AllAppsSection: React.FC = () => {
                             {/* App Icons Grid */}
                             <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-2 sm:gap-3 mb-6">
                                 {[
-                                    { code: 'Ps', label: 'Photoshop' },
-                                    { code: 'Ai', label: 'Illustrator' },
-                                    { code: 'Id', label: 'InDesign' },
-                                    { code: 'Pr', label: 'Premiere Pro' },
-                                    { code: 'Ae', label: 'After Effects' },
-                                    { code: 'Xd', label: 'XD' },
-                                    { code: 'Dn', label: 'Dimension' },
-                                    { code: 'An', label: 'Animate' },
-                                    { code: 'Br', label: 'Bridge' },
-                                    { code: 'Lr', label: 'Lightroom' },
+                                    { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png', label: 'Photoshop' },
+                                    { code: 'Ai', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/1200px-Adobe_Illustrator_CC_icon.svg.png', label: 'Illustrator' },
+                                    { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png', label: 'InDesign' },
+                                    { code: 'Pr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/1200px-Adobe_Premiere_Pro_CC_icon.svg.png', label: 'Premiere Pro' },
+                                    { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png', label: 'After Effects' },
+                                    { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png', label: 'XD' },
+                                    { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png', label: 'Dimension' },
+                                    { code: 'An', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png', label: 'Animate' },
+                                    { code: 'Br', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png', label: 'Bridge' },
+                                    { code: 'Lr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png', label: 'Lightroom' },
                                 ].map((app, i) => (
                                     <AppIcon
                                         key={i}
                                         name={app.code}
                                         label={app.label}
                                         bgColor="bg-white"
+                                        iconUrl={app.iconUrl}
                                         sizeClass="w-10 h-10 sm:w-12 sm:h-12"
                                     />
                                 ))}

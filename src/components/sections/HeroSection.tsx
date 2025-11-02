@@ -93,39 +93,28 @@ export const HeroSection: React.FC = () => {
                                     {/* App Icons Grid */}
                                     <div className="grid grid-cols-5 gap-1.5 sm:gap-2 lg:gap-3 mb-4 sm:mb-6">
                                         {[
-                                            { code: 'Ps' },
-                                            { code: 'Ai' },
-                                            { code: 'Id' },
-                                            { code: 'Pr' },
-                                            { code: 'Ae' },
-                                            { code: 'Xd' },
-                                            { code: 'Dn' },
-                                            { code: 'An' },
-                                            { code: 'Br' },
-                                            { code: 'Lr' },
-                                        ].map((app, i) => {
-                                            const iconMap: { [key: string]: React.ElementType } = {
-                                                'Ps': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Ps</span>,
-                                                'Ai': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Ai</span>,
-                                                'Id': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Id</span>,
-                                                'Pr': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Pr</span>,
-                                                'Ae': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Ae</span>,
-                                                'Xd': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Xd</span>,
-                                                'Dn': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Dn</span>,
-                                                'An': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">An</span>,
-                                                'Br': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Br</span>,
-                                                'Lr': () => <span className="text-white text-sm sm:text-base lg:text-xl font-bold">Lr</span>,
-                                            };
-                                            const Icon = iconMap[app.code];
-                                            return (
-                                                <div
-                                                    key={i}
-                                                    className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-gray-900 rounded-md lg:rounded-lg flex items-center justify-center"
-                                                >
-                                                    {Icon && <Icon />}
-                                                </div>
-                                            );
-                                        }
+                                            { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png' },
+                                            { code: 'Ai', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/1200px-Adobe_Illustrator_CC_icon.svg.png' },
+                                            { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png' },
+                                            { code: 'Pr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/1200px-Adobe_Premiere_Pro_CC_icon.svg.png' },
+                                            { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png' },
+                                            { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png' },
+                                            { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png' },
+                                            { code: 'An', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png' },
+                                            { code: 'Br', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png' },
+                                            { code: 'Lr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png' },
+                                        ].map((app, i) => (
+                                            <div
+                                                key={i}
+                                                className="w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 bg-gray-900 rounded-md lg:rounded-lg flex items-center justify-center overflow-hidden"
+                                            >
+                                                <img
+                                                    src={app.iconUrl}
+                                                    alt={app.code}
+                                                    className="w-full h-full object-cover"
+                                                />
+                                            </div>
+                                        )
                                         )}
                                     </div>
 
