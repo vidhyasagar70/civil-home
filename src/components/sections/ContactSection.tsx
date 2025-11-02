@@ -1,5 +1,5 @@
 import React from 'react';
-import { Send, Mail, Phone, Locate } from 'lucide-react';
+import { Send, Mail, Phone } from 'lucide-react';
 
 export const ContactSection: React.FC = () => {
   const [formData, setFormData] = React.useState({
