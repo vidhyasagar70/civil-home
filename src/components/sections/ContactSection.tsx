@@ -128,16 +128,7 @@ export const ContactSection: React.FC = () => {
               <p className="text-gray-900 font-medium text-sm sm:text-base">Thanjavur, Tamil Nadu, India</p>
             </div>
 
-            {/* <div className="pt-4">
-              <a 
-                href="https://maps.app.goo.gl/UsepnwEqHCPHX3JY7"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-colors flex items-center justify-center gap-2"
-              >
-                <span>View on Google Maps</span>
-              </a>
-            </div> */}
+           
           </div>
         </div>
       </div>
