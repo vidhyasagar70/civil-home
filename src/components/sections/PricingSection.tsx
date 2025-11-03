@@ -49,7 +49,7 @@ export const PricingSection: React.FC = () => {
               </div>
 
               {/* CTA Button */}
-              <button className="w-full bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 text-white py-4 rounded-full font-semibold text-lg hover:shadow-lg transition-shadow">
+              <button onClick={() => window.open('https://imjo.in/fJQM46', '_blank')} className="w-full bg-gradient-to-r from-red-600 via-purple-600 to-blue-600 text-white py-4 rounded-full font-semibold text-lg hover:shadow-lg transition-shadow">
                 Buy Instantly
               </button>
 

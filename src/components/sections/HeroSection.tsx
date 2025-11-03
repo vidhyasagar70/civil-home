@@ -19,7 +19,7 @@ export const HeroSection: React.FC = () => {
 
                     {/* CTA Buttons */}
                     <div className="flex flex-wrap gap-4">
-                        <Button>Buy Instantly</Button>
+                        <Button onClick={() => window.open('https://imjo.in/fJQM46', '_blank')}>Buy Instantly</Button>
                         <Button variant="secondary">Learn More</Button>
                     </div>
 

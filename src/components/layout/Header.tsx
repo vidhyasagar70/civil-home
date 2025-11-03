@@ -47,7 +47,11 @@ export const Header: React.FC = () => {
 
                 {/* CTA Button */}
                 <div className="hidden lg:block">
-                    <Button>Buy Now Instantly</Button>
+                    <Button
+                        onClick={() => window.open('https://imjo.in/fJQM46', '_blank')}
+                    >
+                        Buy Now Instantly
+                    </Button>
                 </div>
 
                 {/* Mobile Menu Button */}
