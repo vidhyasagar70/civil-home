@@ -93,16 +93,16 @@ export const HeroSection: React.FC = () => {
                                     {/* App Icons Grid */}
                                     <div className="grid grid-cols-5 gap-1.5 sm:gap-2 lg:gap-3 mb-4 sm:mb-6">
                                         {[
-                                            { code: 'Ps', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Adobe_Photoshop_CC_icon.svg/512px-Adobe_Photoshop_CC_icon.svg.png' },
-                                            { code: 'Ai', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Adobe_Illustrator_CC_icon.svg/1200px-Adobe_Illustrator_CC_icon.svg.png' },
-                                            { code: 'Id', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Adobe_InDesign_CC_icon.svg/1051px-Adobe_InDesign_CC_icon.svg.png' },
-                                            { code: 'Pr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adobe_Premiere_Pro_CC_icon.svg/1200px-Adobe_Premiere_Pro_CC_icon.svg.png' },
-                                            { code: 'Ae', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Adobe_After_Effects_CC_icon.svg/1200px-Adobe_After_Effects_CC_icon.svg.png' },
-                                            { code: 'Xd', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Adobe_XD_CC_icon.svg/1200px-Adobe_XD_CC_icon.svg.png' },
-                                            { code: 'Dn', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Adobe_Dimension_Logo.svg/768px-Adobe_Dimension_Logo.svg.png' },
-                                            { code: 'An', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Adobe_Animate_CC_icon_%282020%29.svg/2097px-Adobe_Animate_CC_icon_%282020%29.svg.png' },
-                                            { code: 'Br', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Adobe_Bridge_CC_icon.svg/2101px-Adobe_Bridge_CC_icon.svg.png' },
-                                            { code: 'Lr', iconUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Adobe_Photoshop_Lightroom_CC_logo.svg/1051px-Adobe_Photoshop_Lightroom_CC_logo.svg.png' },
+                                            { code: 'Ps', iconUrl: '/icons/Photoshop.png' },
+                                            { code: 'Ai', iconUrl: '/icons/Illustrator.png' },
+                                            { code: 'Id', iconUrl: '/icons/InDesign.png' },
+                                            { code: 'Pr', iconUrl: '/icons/PremierePro.png' },
+                                            { code: 'Ae', iconUrl: '/icons/AfterEffects.png' },
+                                            { code: 'Xd', iconUrl: '/icons/AdobeXD.png' },
+                                            { code: 'Dn', iconUrl: '/icons/Dimension.png' },
+                                            { code: 'An', iconUrl: '/icons/Animate.png' },
+                                            { code: 'Br', iconUrl: '/icons/Bridge.png' },
+                                            { code: 'Lr', iconUrl: '/icons/Lightroom.png' },
                                         ].map((app, i) => (
                                             <div
                                                 key={i}

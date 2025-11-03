@@ -61,7 +61,7 @@ export const Footer: React.FC = () => {
             <h4 className="text-white font-semibold mb-4">Follow Us</h4>
             <div className="flex flex-wrap gap-3">
               <a
-                href="https://www.facebook.com/civildigitalstore"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors"
@@ -70,7 +70,7 @@ export const Footer: React.FC = () => {
                 <Facebook className="w-5 h-5" />
               </a>
               <a
-                href="https://www.instagram.com/civildigitalstore/"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-pink-600 transition-colors"
@@ -79,7 +79,7 @@ export const Footer: React.FC = () => {
                 <Instagram className="w-5 h-5" />
               </a>
               <a
-                href="https://www.youtube.com/@CivilDigitalStore"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors"
@@ -88,7 +88,7 @@ export const Footer: React.FC = () => {
                 <Youtube className="w-5 h-5" />
               </a>
               <a
-                href="https://www.linkedin.com/in/civil-digitalstore-907769287/"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors"
@@ -97,7 +97,7 @@ export const Footer: React.FC = () => {
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="https://x.com/cDigitalstore"
+                href=""
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-sky-500 transition-colors"
